@@ -1,0 +1,11 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    QX80_ABS_STEER_ANG: 0.1
+  response: '760056212080001'
+- expected_values:
+    QX80_ABS_STEER_ANG: -2.8
+  response: 76005621208FFE4
+- expected_values:
+    QX80_ABS_STEER_ANG: -1.6
+  response: 76005621208FFF0

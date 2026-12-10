@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221139|din=C0,dout=81
+test_cases:
+- expected_values:
+    QX80_CAM_DUTY_B2: 0
+  response: '7E80462113900'
+- expected_values:
+    QX80_CAM_DUTY_B2: 28.90625
+  response: 7E8046211394A
+- expected_values:
+    QX80_CAM_DUTY_B2: 30.07812
+  response: 7E8046211394D
+- expected_values:
+    QX80_CAM_DUTY_B2: 32.8125
+  response: '7E80462113954'
+- expected_values:
+    QX80_CAM_DUTY_B2: 33.20312
+  response: '7E80462113955'
+- expected_values:
+    QX80_CAM_DUTY_B2: 34.76562
+  response: '7E80462113959'
