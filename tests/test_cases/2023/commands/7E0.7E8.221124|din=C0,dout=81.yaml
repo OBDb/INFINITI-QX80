@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221124|din=C0,dout=81
 test_cases:
 - expected_values:
-    QX80_AF_ADJ_B2: -3
-  response: '7E80462112461'
+    QX80_AF_ADJ_B2: -8
+  response: 7E8046211245C
 - expected_values:
     QX80_AF_ADJ_B2: 15
   response: '7E80462112473'
