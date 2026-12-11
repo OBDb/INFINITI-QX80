@@ -4,5 +4,5 @@ test_cases:
     QX80_CAM_DUTY_B2: 0
   response: '7E80462113900'
 - expected_values:
-    QX80_CAM_DUTY_B2: 35.54688
-  response: 7E8046211395B
+    QX80_CAM_DUTY_B2: 94.92188
+  response: 7E804621139F3
